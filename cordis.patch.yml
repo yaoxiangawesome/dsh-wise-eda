@@ -1,0 +1,6 @@
+# Wise EDA (dsh-wise-eda): fixed, validated tools over the built-in JLCEDA Pro CLI.
+# No arbitrary-code tool and no shell tool are registered.
+- insert:
+    - id: dsh-wise-eda
+      name: dsh-wise-eda
+      config: {}

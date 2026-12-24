@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="dsh-easyeda">
+  <rect width="128" height="128" rx="26" fill="#155eef"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round">
+    <rect x="32" y="32" width="64" height="64" rx="10"/>
+    <path d="M50 16v16M78 16v16M50 96v16M78 96v16M16 50h16M16 78h16M96 50h16M96 78h16"/>
+  </g>
+  <path d="M70 45 49 69h15l-6 20 22-28H65z" fill="#ffcf33"/>
+</svg>

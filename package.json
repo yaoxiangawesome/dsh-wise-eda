@@ -1,0 +1,60 @@
+{
+  "name": "dsh-wise-eda",
+  "version": "0.2.0",
+  "description": "Wise EDA：在 DSH 里直接操作嘉立创EDA专业版画原理图和 PCB，支持查立创商城器件和数据手册",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "scripts",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "easyeda",
+    "lceda",
+    "嘉立创EDA",
+    "pcb",
+    "schematic",
+    "datasheet"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yaoxiangawesome/dsh-wise-eda.git"
+  },
+  "homepage": "https://github.com/yaoxiangawesome/dsh-wise-eda#readme",
+  "bugs": {
+    "url": "https://github.com/yaoxiangawesome/dsh-wise-eda/issues"
+  },
+  "author": {
+    "name": "Wise",
+    "email": "318127803+yaoxiangawesome@users.noreply.github.com",
+    "url": "https://github.com/yaoxiangawesome"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.5"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}

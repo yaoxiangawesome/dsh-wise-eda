@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Wise EDA",
+    "description": "通过嘉立创EDA专业版内置的 lceda-pro 本地 CLI，实时读取并操作当前可见的原理图/PCB；支持立创商城参数、PDF 数据手册缓存检索和本机经验库。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Wise EDA",
+    "description": "Inspect and safely edit the currently open JLCEDA Pro desktop schematic/PCB through its built-in lceda-pro CLI. Includes LCSC datasheet caching, PDF search, and a local lessons library.",
+    "detail": "docs/DETAIL.md"
+  }
+}
