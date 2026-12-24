@@ -7,6 +7,7 @@ Wise EDA 是 [DeepSeek Harness](https://github.com/deepseek-harness)（DSH）的
 - GitHub：<https://github.com/yaoxiangawesome/dsh-wise-eda>
 - 问题反馈：<https://github.com/yaoxiangawesome/dsh-wise-eda/issues>
 - 当前版本：0.2.0（npm 包名 `dsh-wise-eda`，MIT 许可证）
+- 作者公开的 PCB 实战经验：[docs/PCB_LESSONS.md](docs/PCB_LESSONS.md)
 
 ## 功能
 
@@ -190,6 +191,8 @@ easyeda_lesson_clear
 ```
 
 存放于插件缓存 `cache/lessons.json`。只保存 summary/details/tool/action/errorCode/tags，不自动采集工程、会话或参数；自由文本里的路径和 UUID 会替换为占位符。工具失败时会自动检索相似的历史经验作为提示，历史经验可能不属于当前环境，需要核对。删除和清空同样两阶段确认，只影响本机经验库，不影响 EDA 工程。
+
+本机经验库默认只保存在本机，不会自动上传。作者按实践整理、适合公开分享的 PCB 规则见 [docs/PCB_LESSONS.md](docs/PCB_LESSONS.md)（含器件间距、GND 铺铜与过孔、电源线宽、圆角板框、铺铜顺序等）。
 
 ## 安全与隐私
 
