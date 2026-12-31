@@ -6,7 +6,7 @@ Wise EDA 是 [DeepSeek Harness](https://github.com/deepseek-harness)（DSH）的
 
 - GitHub：<https://github.com/yaoxiangawesome/dsh-wise-eda>
 - 问题反馈：<https://github.com/yaoxiangawesome/dsh-wise-eda/issues>
-- 当前版本：0.2.0（npm 包名 `dsh-wise-eda`，MIT 许可证）
+- 当前版本：0.2.1（npm 包名 `dsh-wise-eda`，MIT 许可证）
 - 作者公开的 PCB 实战经验：[docs/PCB_LESSONS.md](docs/PCB_LESSONS.md)
 
 ## 功能
@@ -24,7 +24,7 @@ Wise EDA 是 [DeepSeek Harness](https://github.com/deepseek-harness)（DSH）的
 | 项目 | 要求 |
 | --- | --- |
 | 操作系统 | Windows（面向嘉立创EDA专业版桌面客户端） |
-| DSH | Desktop 0.3.x；`engines.dsh` 为 `^0.3.0-rc.5`，Node.js 22 或更新 |
+| DSH | Desktop 0.4.x；`engines.dsh` 为 `^0.4.0-rc.2`，Node.js 22 或更新 |
 | EasyEDA | 嘉立创EDA专业版桌面客户端，4.1.128 验证；已登录，工程和编辑器窗口已打开 |
 | CLI | 客户端自带的 `lceda-pro`。若不在 `PATH`，把环境变量 `LCEDA_CLI_PATH` 指向其可执行文件 |
 | PDF 搜索 | Python 3 + `pypdf`。优先使用 DSH 自带运行时；也可用环境变量或系统 Python |
@@ -238,7 +238,7 @@ Python 探测顺序：`DSH_WISE_EDA_PYTHON` / 旧环境变量 → DSH 自带运�
 | `LCSC_NOT_FOUND` / 查询无结果 | C 编号或型号不匹配；先用 `easyeda_part_search` 确认精确候选，不能用近似件去放置或改封装 |
 | `LCSC_HTTP_...` / 网络错误 | 商城页面接口暂时不可用、限流或网络不通；稍后重试，不把失败当空参数继续 |
 | `SESSION_BUSY` 或响应超时 | EDA 正在处理重绘/弹出模态窗口或界面忙；等界面空闲、处理弹窗，再重试相同只读查询；修改动作先重新预览 |
-| 工具没出现在 DSH 对话 | 确认插件已启用且版本为 0.2.0；查看 DSH 插件加载日志；通常重载插件或重启 DSH 即可。本地安装使用源码目录作为目标，不要手改 profile |
+| 工具没出现在 DSH 对话 | 确认插件已启用且版本为 0.2.1；查看 DSH 插件加载日志；通常重载插件或重启 DSH 即可。本地安装使用源码目录作为目标，不要手改 profile |
 | 提示 `EASYEDA_ERROR` 且信息来自 EDA | 先按错误原文定位，再用 `easyeda_connection current` 和 `easyeda_read` 核对当前工程/文档，避免在有未保存改动的错误工程上重试 |
 
 ## 已知边界
@@ -248,6 +248,10 @@ Python 探测顺序：`DSH_WISE_EDA_PYTHON` / 旧环境变量 → DSH 自带运�
 - 固定动作能覆盖常用设计流程；复杂任意图形、高速布线、任意多边形铺铜或自定义脚本不是本插件的默认能力。`replace_footprint` 风险较高，焊盘网络可能丢失，属于需要人工核对的高级动作。
 - PDF 搜索基于文本型 PDF；纯扫描图片 PDF 无文本时不会 OCR，也不会编造内容。
 - 发布到 npm/插件市场需要维护者自己的 npm/GitHub 账号与认证；本地源码可离线安装使用。GitHub 仓库：<https://github.com/yaoxiangawesome/dsh-wise-eda>。
+
+## 兼容性记录
+
+- **0.2.1**：适配 DSH Desktop 0.4.x，`engines.dsh` 从 `^0.3.0-rc.5` 提升到 `^0.4.0-rc.2`，并在 0.4.0-rc.2 上重新加载验证。插件仍是零依赖 host bundle，只使用 `ctx.effect`、`ctx.tools.register` 和本地 `defineTool` 定义；0.4.0 的工具注册、工具参数 schema、输出 `render` 与 `execute` 约定兼容，无需改动任何 EasyEDA 操作或数据接口。本包不再声明兼容 DSH 0.3.x。
 
 ## 开发与测试
 

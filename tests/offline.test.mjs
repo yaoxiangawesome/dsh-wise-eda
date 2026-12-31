@@ -137,7 +137,7 @@ test('plugin registers exactly thirteen validated tools and no arbitrary-code pa
 test('package metadata is publishable, branded Wise EDA, and excludes tests from npm files', async () => {
   const packageJson = JSON.parse(await fs.readFile(new URL('../package.json', import.meta.url), 'utf8'));
   assert.equal(packageJson.name, 'dsh-wise-eda');
-  assert.equal(packageJson.version, '0.2.0');
+  assert.equal(packageJson.version, '0.2.1');
   assert.equal(packageJson.private, undefined);
   assert.match(packageJson.description, /^Wise EDA：/);
   assert.equal(packageJson.license, 'MIT');
@@ -149,7 +149,7 @@ test('package metadata is publishable, branded Wise EDA, and excludes tests from
   assert.equal(packageJson.bugs.url, 'https://github.com/yaoxiangawesome/dsh-wise-eda/issues');
   assert.equal(packageJson.author.name, 'Wise');
   assert.equal(packageJson.author.email, '318127803+yaoxiangawesome@users.noreply.github.com');
-  assert.equal(packageJson.engines.dsh, '^0.3.0-rc.5');
+  assert.equal(packageJson.engines.dsh, '^0.4.0-rc.2');
   assert.equal(packageJson.dependencies, undefined);
   assert.equal(packageJson.devDependencies, undefined);
   assert.equal(packageJson.dsh.bundle.patch, './cordis.patch.yml');
