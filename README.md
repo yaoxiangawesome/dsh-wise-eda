@@ -5,6 +5,7 @@ Wise EDA 是 [DeepSeek Harness](https://github.com/deepseek-harness)（DSH）的
 它不是离线原理图/PCB 文件生成器，不读取或改写工程文件格式，不启动 headless 编辑器，也不生成文件让用户导入。读、改、检查都在真实可见的客户端会话中完成；修改后会重新读取界面状态确认。
 
 - GitHub：<https://github.com/yaoxiangawesome/dsh-wise-eda>
+- npm：<https://www.npmjs.com/package/dsh-wise-eda>
 - 问题反馈：<https://github.com/yaoxiangawesome/dsh-wise-eda/issues>
 - 当前版本：0.2.1（npm 包名 `dsh-wise-eda`，MIT 许可证）
 - 作者公开的 PCB 实战经验：[docs/PCB_LESSONS.md](docs/PCB_LESSONS.md)
@@ -35,7 +36,7 @@ Wise EDA 是 [DeepSeek Harness](https://github.com/deepseek-harness)（DSH）的
 
 ### 从 npm 安装
 
-包发布到 npm 后，在 DSH 桌面版的插件管理中使用安装入口，填写包名：
+包已发布到 npm（<https://www.npmjs.com/package/dsh-wise-eda>）。在 DSH 桌面版的插件管理中使用安装入口，填写包名：
 
 ```text
 dsh-wise-eda
